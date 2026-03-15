@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="https://res.cloudinary.com/dggezuxyw/image/upload/f_auto,q_auto,w_64/v1757341519/Aleef-Logo_xqm7xp.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- DNS Preconnect for Cloudinary -->
+    <link rel="preconnect" href="https://res.cloudinary.com" />
+    <link rel="dns-prefetch" href="https://res.cloudinary.com" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Premium pet nutrition crafted with love and the finest natural ingredients for your beloved companions. Trusted by pet parents for over 30 years." />
+    <meta name="keywords" content="pet food, premium pet nutrition, dog food, cat food, natural ingredients, healthy pets, Aleef" />
+    <meta name="author" content="Aleef Pet Food" />
+    
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="Aleef - Premium Pet Nutrition for Your Beloved Companions" />
+    <meta property="og:description" content="Premium pet nutrition crafted with love and the finest natural ingredients for your beloved companions. Trusted by pet parents for over 30 years." />
+    <meta property="og:image" content="https://res.cloudinary.com/dggezuxyw/image/upload/f_auto,q_auto,w_1200/v1757341519/Aleef-Logo_xqm7xp.png" />
+    <meta property="og:url" content="https://aleef-petfood.com" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aleef - Premium Pet Nutrition" />
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aleef - Premium Pet Nutrition for Your Beloved Companions" />
+    <meta name="twitter:description" content="Premium pet nutrition crafted with love and the finest natural ingredients for your beloved companions." />
+    <meta name="twitter:image" content="https://res.cloudinary.com/dggezuxyw/image/upload/f_auto,q_auto,w_1200/v1757341519/Aleef-Logo_xqm7xp.png" />
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Aleef Pet Food",
+      "url": "https://aleef-petfood.com",
+      "logo": "https://res.cloudinary.com/dggezuxyw/image/upload/f_auto,q_auto,w_400/v1757341519/Aleef-Logo_xqm7xp.png",
+      "description": "Premium pet nutrition crafted with love and the finest natural ingredients for your beloved companions.",
+      "foundingDate": "1994",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+201055589830",
+        "contactType": "customer service",
+        "availableLanguage": ["English", "Arabic"]
+      },
+      "sameAs": [
+        "https://www.facebook.com/people/Aleef/61552750551002/",
+        "https://www.instagram.com/aleef.petfood",
+        "https://www.tiktok.com/@aleef.petfood"
+      ]
+    }
+    </script>
+    
+    <title>Aleef - Premium Pet Food</title>
+    
+    <!-- Chatbase Identity Verification Configuration -->
+    <script>
+      // Generate a unique user ID (in production, this should come from your authentication system)
+      function generateUserId() {
+        return 'user_' + Math.random().toString(36).substr(2, 9) + '_' + Date.now();
+      }
+      
+      // Configure Chatbase user identity
+      window.chatbaseUserConfig = {
+        user_id: generateUserId(), // Replace with actual user ID from your auth system
+        user_hash: "PLACEHOLDER_HASH", // CRITICAL: Replace with server-generated HMAC hash
+        user_metadata: {
+          name: "Pet Owner", // Replace with actual user name
+          email: "user@example.com", // Replace with actual user email
+          subscription: "premium", // Add any relevant user metadata
+          joined_date: new Date().toISOString()
+        }
+      };
+      
+      // Optional: Log configuration for debugging (remove in production)
+      console.log('Chatbase User Config:', {
+        user_id: window.chatbaseUserConfig.user_id,
+        has_hash: !!window.chatbaseUserConfig.user_hash,
+        metadata_keys: Object.keys(window.chatbaseUserConfig.user_metadata)
+      });
+    </script>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M6FQ4HW4QT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-M6FQ4HW4QT');
+    </script>
+    
+    <script>
+    window.embeddedChatbotConfig = {
+      chatbotId: "uNoXY3yECD00zcIKx5OSq",
+      domain: "www.chatbase.co"
+    }
+    </script>
+    <script
+      src="https://www.chatbase.co/embed.min.js"
+      chatbotId="uNoXY3yECD00zcIKx5OSq"
+      domain="www.chatbase.co"
+      defer>
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

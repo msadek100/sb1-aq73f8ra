@@ -1,0 +1,2 @@
+/shop https://aleefshop.lovable.app 301
+/shop/* https://aleefshop.lovable.app/:splat 301
